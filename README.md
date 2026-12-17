@@ -17,6 +17,4 @@ composer run dev
 
 The database file is not in Git: the migrate command offers to create it, answer yes.
 
-On Windows PowerShell, use `copy .env.example .env` instead of `cp`.
-
 Then open http://localhost:8000
